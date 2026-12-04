@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pt-BR"> 
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+<title>The Gabriel Times</title> 
+
+</head>
+<style> 
+
+@font-face {
+font-family: "Black Kiyrand";
+src: url("fonts/Black-Kiyrand.ttf") format("truetype");
+font-weight: normal;
+} 
+
+@font-face {
+font-family: "Open Sauce";
+src: url("fonts/OpenSauce-Regular.ttf") format("truetype");
+font-weight: normal;
+}
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+} 
+
+body {
+background-color: #F5EFE5;
+color: #111111;
+font-family: "Times New Roman", serif;
+} 
+
+.jornal {
+width: 100%;
+max-width: 1600px;
+margin: auto;
+padding: 65px 6.5%;
+} 
+
+.cabecalho {
+display: grid;
+grid-template-columns: 1fr 3fr 1fr;
+align-items: center;
+text-align: center;
+gap: 20px;
+padding-bottom: 38px;
+} 
+
+.lema {
+border: 2px solid #111111;
+padding: 3px;
+font-family: "Times New Roman", serif;
+font-size: 25px;
+font-weight: bold;
+line-height: 1.4;
+} 
+
+.cabecalho h1 {
+font-family: "Black Kiyrand", Georgia, serif;
+font-size: 80px;
+font-weight: normal;
+white-space: nowrap;
+} 
+
+.logo img {
+width: 125px;
+height: auto;
+object-fit: contain;
+} 
+
+.edicao {
+border-top: 3px solid #111111;
+border-bottom: 3px solid #111111; 
+
+padding: 13px 0; 
+
+text-align: center; 
+
+font-family: "Times New Roman", serif;
+font-size: 25px;
+font-weight: bold;
+} 
+
+.navegacao {
+padding-top: 16px;
+padding-bottom: 5px;
+} 
+
+.navegacao a {
+color: #111111;
+text-decoration: none; 
+
+font-family: "Times New Roman", serif;
+font-size: 25px;
+font-weight: bold;
+} 
+
+.navegacao a:hover {
+text-decoration: underline;
+} 
+
+.rodape {
+margin-top: 35px;
+padding-top: 15px; 
+
+border-top: 3px solid #111111; 
+
+font-family: "Times New Roman", serif;
+font-size: 18px;
+text-align: center;
+} 
+
+.colunas {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+align-items: start;
+} 
+
+.coluna {
+padding: 0 28px;
+min-width: 0;
+} 
+
+/* Linhas verticais */ 
+
+.coluna:not(:last-child) {
+border-right: 3px solid #111111;
+} 
+
+.coluna h2 {
+font-family: "Open Sauce", Arial, sans-serif;
+font-size: 40px;
+font-weight: normal;
+text-align: center; 
+
+margin-bottom: 15px;
+} 
+
+.coluna p {
+font-family: "Times New Roman", serif;
+font-size: 25px;
+font-weight: normal; 
+
+line-height: 1.45;
+text-align: justify; 
+
+margin-top: 15px;
+} 
+
+ul {
+list-style-type: circle;
+font-family: "Times New Roman", serif; 
+
+font-size: 20px;
+font-weight: normal; 
+
+line-height: 1.45;
+text-align: justify; 
+
+margin-top: 15px
+} 
+
+.foto-perfil {
+display: block; 
+
+width: 75%;
+height: auto; 
+
+margin: 0 auto;
+object-fit: cover;
+} 
+
+.foto-hobbies {
+display: block; 
+
+width: 75%;
+height: auto; 
+
+margin: 15px auto;
+object-fit: cover;
+} 
+
+@media (max-width: 1000px) { 
+
+.jornal {
+padding: 35px 4%;
+} 
+
+.cabecalho {
+grid-template-columns: 1fr 2fr 1fr;
+} 
+
+.cabecalho h1 {
+font-size: 50px;
+white-space: normal;
+} 
+
+.lema {
+font-size: 18px;
+} 
+
+.coluna {
+padding: 0 15px;
+} 
+
+.coluna h2 {
+font-size: 28px;
+} 
+
+.coluna p {
+font-size: 20px;
+}
+} 
+
+@media (max-width: 650px) { 
+
+.cabecalho {
+grid-template-columns: 1fr;
+gap: 18px;
+} 
+
+.lema {
+width: fit-content;
+margin: auto;
+} 
+
+.cabecalho h1 {
+font-size: 48px;
+} 
+
+.logo img {
+width: 90px;
+} 
+
+.edicao {
+font-size: 18px;
+} 
+
+.colunas {
+grid-template-columns: 1fr;
+} 
+
+.coluna {
+padding: 25px 5px;
+border-right: none !important;
+border-bottom: 2px solid #111111;
+} 
+
+.coluna h2 {
+font-size: 32px;
+} 
+
+.coluna p {
+font-size: 20px;
+} 
+
+.foto-perfil,
+.foto-hobbies {
+width: 70%;
+} 
+
+.navegacao a {
+font-size: 20px;
+}
+} 
+
+</style>
+<body> 
+
+<main class="jornal"> 
+
+<header class="cabecalho"> 
+
+<div class="lema">
+Entre ideias,<br>
+palavras e<br>
+experiências
+</div> 
+
+<h1>The Gabriel Times</h1> 
+
+<div class="logo">
+<img
+src="imagens/logo-etec.png"
+alt="Logotipo Centro Paula Souza"
+>
+</div> 
+
+</header> 
+
+<div class="edicao">
+Edição Especial – 27 de novembro de 2026
+</div> 
+
+<nav class="navegacao">
+<a href="cidades.html" target="_blank" rel="noopener noreferrer">
+Cidades que eu quero visitar
+</a>
+</nav> 
+
+<section class="colunas"> 
+
+<article class="coluna"> 
+
+<h2>Quem sou eu?</h2> 
+
+>
+<img
+class="foto-perfil"
+src="imagens/perfil.jpg"
+alt="Foto de Gabriel"
+> 
+
+<p>
+Aos 17 anos, Gabriel é estudante da ETEC Professor André Bogasian. Interessado por literatura e poesia, encontra nos estudos diferentes formas de transformar a percepção em conhecimento. Além da escola, possui vivência em estar presente com diferentes pessoas, buscando conhecer uma diversidade de personalidades, gostos e curiosidades.
+</p> 
+
+<p>
+Yamazaki demonstra interesse pela exploração de recursos tecnológicos e ferramentas digitais, áreas nas quais desenvolve competências relacionadas à organização, comunicação, produção textual, divulgação e entretenimento. Entre suas atividades, destaca-se a utilização do Canva, plataforma na qual desenvolve projetos gráficos, wireframes, cartazes, edições visuais e materiais destinados a apresentações. Suas produções evidenciam a combinação entre criatividade, planejamento e comunicação visual.
+</p> 
+
+<p>
+Residente na zona oeste de São Paulo, Yamazaki mantém uma relação próxima com os espaços públicos e áreas verdes da capital paulista. Entre seus destinos habituais estão o Parque Chico Mendes, o Parque Villa-Lobos e o Parque Ibirapuera, ambientes que frequenta para praticar vôlei com outros visitantes, registrar momentos por meio da fotografia, acompanhado de familiares, ou simplesmente contemplar a paisagem e aproveitar o contato com a natureza. Entre os locais mencionados, o Parque Villa-Lobos ocupa posição de destaque em suas preferências, sobretudo pela localização e facilidade de acesso.
+</p> 
+
+<img
+class="foto-perfil"
+src="imagens/villa-lobos.jpg"
+alt="Imagem do Parque Villa-Lobos"
+>
+<p>
+No ambiente escolar, Yamazaki também exerce a função de representante de turma, assumindo um papel de interlocução entre os estudantes e contribuindo para a integração de seus colegas. A experiência proporciona oportunidades de desenvolvimento interpessoal e aprimoramento de competências relacionadas à organização, comunicação e responsabilidade. Sua atuação reforça a importância da participação coletiva e do envolvimento na dinâmica escolar.
+soais, organização e responsabilidade.
+</p> 
+
+</article> 
+
+<article class="coluna"> 
+
+<h2>Hobbies e interesses</h2> 
+
+<p>
+A literatura ocupa um espaço significativo entre os interesses de Yamazaki, que encontra nos livros, na poesia e nas obras de autores consagrados diferentes formas de expressão e conhecimento. Seus gêneros literários prediletos transitam entre a ação e o terror, enquanto sua leitura de poemas concentra-se em temáticas como otimismo, cotidiano e percepção. Entre suas principais referências literárias estão Carlos Drummond de Andrade e William Shakespeare, nomes cuja produção atravessa gerações e permanece presente no cenário cultural.
+</p> 
+
+<p>
+No campo acadêmico, Yamazaki demonstra particular interesse pela geografia e pela biologia, disciplinas que figuram entre suas preferidas. Sua curiosidade concentra-se na compreensão dos fenômenos naturais, na diversidade cultural entre países, nas tradições locais e nas relações geopolíticas. Esse interesse pelo funcionamento das sociedades e pela organização territorial também se manifesta em seu entretenimento digital, especialmente nos simuladores de planejamento urbano e gerenciamento de transportes. Entre os títulos de sua preferência estão OpenTTD e Cities: Skylines, jogos que envolvem estratégia, infraestrutura e administração de cidades.
+</p> 
+
+<img
+class="foto-hobbies"
+src="imagens/hobbies.jpg"
+alt="Captura de Tela do OpenTTD"
+> 
+
+<p>
+Além das atividades acadêmicas, Yamazaki reúne conhecimentos em lógica de programação, aplicados principalmente à criação de jogos digitais. Em 2022, desenvolveu Solar System Tycoon, projeto publicado na plataforma Roblox, cuja proposta consiste na construção de um sistema solar personalizado. Na dinâmica do jogo, os participantes acumulam pontos para ampliar progressivamente seus domínios e desenvolver suas próprias estruturas espaciais. A iniciativa representa uma de suas experiências no campo da criação digital, aproximando raciocínio lógico, planejamento e entretenimento interativo.
+</p> 
+
+<img
+class="foto-hobbies"
+src="imagens/capa-do-jogo.jpg"
+alt="Imagem do jogo Solar System Tycoon"
+> 
+
+</article> 
+
+<article class="coluna"> 
+
+<h2>Curiosidades</h2> 
+
+<p>
+Algumas curiosidades de Yamazaki
+</p> 
+
+<ul>
+<li>
+Entre suas iniciativas literárias, Yamazaki é autor do e-book 20 Milhas de Casa, obra na qual narra a trajetória de uma personagem diante de diferentes desafios pessoais, incluindo uma mudança repentina de residência, a adaptação a uma nova escola e o estabelecimento de novas amizades.
+</li>
+<li>
+Yamazaki também demonstra curiosidade pelos estudos astronômicos, especialmente na investigação de diferentes espécies de planetas e sistemas solares. Seu interesse pelo tema motivou, inclusive, o desenvolvimento de um jogo relacionado ao universo espacial. Paralelamente, dedica-se à pesquisa de conceitos astrológicos, explorando assuntos como signos, planetas e trânsitos planetários.
+</li>
+<li>
+No campo da expressão artística, mantém um perfil dedicado à publicação de poesias, espaço no qual compartilha publicamente ideias, pensamentos e percepções por meio de frases, poemas e citações. A iniciativa representa uma de suas formas de expressão pessoal e aproxima sua produção literária de outros leitores.
+</li>
+<li>
+Entre os episódios particulares de sua trajetória, destaca-se a organização de uma comemoração de aniversário na sala de aula, preparada com mesas decoradas, balões, salgados e brigadeiros. Essa festa evidencia seu apreço pelas festividades e pela celebração de datas especiais, especialmente próxima a amigos e familiares
+</li>
+<li>
+Por fim, em sua rotina, Yamazaki pratica natação no Sesc, atividade realizada por vivência e entretenimento. A prática proporciona momentos de lazer, contribui para o fortalecimento da saúde e acrescenta uma experiência recreativa à sua rotina.
+</li>
+</ol> 
+
+</article> 
+
+</section> 
+
+<footer class="rodape"> 
+
+THE GABRIEL TIMES · EDIÇÃO ESPECIAL 
+
+</footer> 
+
+</main> 
+
+</body>
+</html>
