@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt-BR"> 
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+<title>Cidades que eu quero visitar | The Gabriel Times</title> 
+
+<style> 
+
+@font-face {
+font-family: "Black Kiyrand";
+src: url("fonts/Black-Kiyrand.ttf") format("truetype");
+} 
+
+@font-face {
+font-family: "Open Sauce";
+src: url("fonts/OpenSauce-Regular.ttf") format("truetype");
+} 
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+} 
+
+body {
+background-color: #F4F0E6;
+color: #111111;
+font-family: "Times New Roman", serif;
+} 
+
+.pagina {
+width: 100%;
+max-width: 1600px;
+margin: auto;
+padding: 45px 6.5%;
+} 
+
+.cabecalho {
+display: grid;
+grid-template-columns: 1fr 3fr 1fr;
+align-items: center;
+text-align: center;
+gap: 20px;
+padding-bottom: 35px;
+} 
+
+.identidade {
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+gap: 12px;
+} 
+
+.navegacao {
+padding-top: 16px;
+padding-bottom: 5px;
+} 
+
+.navegacao a {
+color: #111111;
+text-decoration: none; 
+
+font-family: "Times New Roman", serif;
+font-size: 20px;
+font-weight: bold;
+} 
+
+.navegacao a:hover {
+text-decoration: underline;
+} 
+
+.lema {
+border: 2px solid #111111;
+padding: 5px 12px; 
+
+font-family: "Times New Roman", serif;
+font-size: 25px;
+font-weight: bold;
+line-height: 1.35;
+text-align: center;
+} 
+
+.cabecalho h1 {
+font-family: "Black Kiyrand", Georgia, serif;
+font-size: 80px;
+font-weight: normal;
+white-space: nowrap;
+} 
+
+.logo img {
+width: 125px;
+height: auto;
+object-fit: contain;
+} 
+
+.divisoria {
+width: 100%;
+height: 3px;
+background-color: #111111;
+border: none;
+} 
+
+.edicao {
+text-align: center;
+padding: 13px 0; 
+
+font-family: "Times New Roman", serif;
+font-size: 25px;
+font-weight: bold; 
+
+border-bottom: 3px solid #111111;
+} 
+
+.titulo-secao {
+margin-top: 30px;
+margin-bottom: 12px; 
+
+font-family: "Open Sauce", Arial, sans-serif;
+font-size: 40px;
+font-weight: normal;
+text-align: center;
+} 
+
+.descricao {
+font-family: "Times New Roman", serif;
+font-size: 25px;
+line-height: 1.4;
+text-align: justify; 
+
+margin: 20px 0 30px;
+} 
+
+.lista-cidades {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 35px 40px; 
+
+padding-top: 25px;
+border-top: 2px solid #111111;
+} 
+
+.cidade {
+display: flex;
+flex-direction: column;
+align-items: center; 
+
+padding: 15px 20px 25px;
+border-bottom: 1px solid #777777;
+} 
+
+.cidade img {
+width: 100%;
+max-width: 480px;
+aspect-ratio: 16 / 9; 
+
+object-fit: cover;
+display: block; 
+
+margin-bottom: 15px;
+} 
+
+/* NOME DA CIDADE */ 
+
+.cidade a {
+color: #111111; 
+
+font-family: "Times New Roman", serif;
+font-size: 25px;
+font-weight: bold; 
+
+text-decoration: none;
+text-align: center; 
+
+transition: 0.2s;
+} 
+
+.cidade a:hover {
+text-decoration: underline;
+} 
+
+.rodape {
+margin-top: 35px;
+padding-top: 15px; 
+
+border-top: 3px solid #111111; 
+
+font-family: "Times New Roman", serif;
+font-size: 18px;
+text-align: center;
+} 
+
+@media (max-width: 1000px) { 
+
+.pagina {
+padding: 35px 4%;
+} 
+
+.cabecalho {
+grid-template-columns: 1fr 2fr 1fr;
+} 
+
+.cabecalho h1 {
+font-size: 50px;
+white-space: normal;
+} 
+
+.lema {
+font-size: 18px;
+} 
+
+.lista-cidades {
+gap: 25px;
+}
+}
+
+
+@media (max-width: 650px) { 
+
+.cabecalho {
+grid-template-columns: 1fr;
+gap: 18px;
+} 
+
+.identidade {
+align-items: center;
+} 
+
+.cabecalho h1 {
+font-size: 48px;
+} 
+
+.logo img {
+width: 90px;
+} 
+
+.edicao {
+font-size: 19px;
+} 
+
+.titulo-secao {
+font-size: 30px;
+} 
+
+.descricao {
+font-size: 20px;
+} 
+
+.lista-cidades {
+grid-template-columns: 1fr;
+gap: 15px;
+} 
+
+.cidade img {
+max-width: 100%;
+} 
+
+.cidade a {
+font-size: 23px;
+}
+} 
+
+</style> 
+
+</head>
+
+
+<body> 
+
+<main class="pagina"> 
+
+<header class="cabecalho"> 
+
+<div class="identidade"> 
+
+<div class="lema">
+Entre ideias,<br>
+palavras e<br>
+experiências
+</div> 
+
+</div>
+
+
+<h1>The Gabriel Times</h1>
+
+
+<div class="logo"> 
+
+<img
+src="imagens/logo-etec.png"
+alt="Logotipo Centro Paula Souza"
+> 
+
+</div> 
+
+</header> 
+
+<hr class="divisoria"> 
+
+<div class="edicao"> 
+
+Edição Especial – 27 de novembro de 2026 
+
+</div> 
+
+<section class="introducao"> 
+
+<nav class="navegacao">
+<a href="cidades.html" target="_blank" rel="noopener noreferrer">
+Início
+</a>
+</nav> 
+
+<h2 class="titulo-secao">
+Cidades que eu quero visitar
+</h2> 
+
+</section> 
+
+<section class="lista-cidades"> 
+
+<article class="cidade"> 
+
+<img
+src="imagens/cidade-1.jpg"
+alt="Foto da primeira cidade"
+> 
+
+<a
+href="https://pt.wikipedia.org/wiki/Armação_dos_Búzios"
+target="_blank"
+rel="noopener noreferrer"
+>
+Armação dos Búzios
+</a> 
+
+</article> 
+
+<article class="cidade"> 
+
+<img
+src="imagens/cidade-2.jpg"
+alt="Foto da segunda cidade"
+> 
+
+<a
+href="https://pt.wikipedia.org/wiki/Foz_do_Iguaçu"
+target="_blank"
+rel="noopener noreferrer"
+>
+Foz do Iguaçu
+</a> 
+
+</article> 
+
+<article class="cidade"> 
+
+<img
+src="imagens/cidade-3.jpg"
+alt="Foto da terceira cidade"
+> 
+
+<a
+href="https://pt.wikipedia.org/wiki/Gramado"
+target="_blank"
+rel="noopener noreferrer"
+>
+Gramado
+</a> 
+
+</article> 
+
+<article class="cidade"> 
+
+<img
+src="imagens/cidade-4.jpg"
+alt="Foto da quarta cidade"
+> 
+
+<a
+href="https://pt.wikipedia.org/wiki/Ouro_Preto"
+target="_blank"
+rel="noopener noreferrer"
+>
+Ouro Preto
+</a> 
+
+</article>
+
+
+</section> 
+
+<footer class="rodape"> 
+
+THE GABRIEL TIMES · EDIÇÃO ESPECIAL 
+
+</footer>
+
+
+</main> 
+
+</body> 
+
+</html>
